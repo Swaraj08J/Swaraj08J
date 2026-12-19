@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Swaraj Jadhavar 👋
 
-<!--
-**Swaraj08J/Swaraj08J** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creator • Developer • Innovator
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building digital projects and exploring technology, software development, creative design and innovation.
+
+🚀 My Identity
+
+SELF RULE CREATIONS
+
+INNOVATION BEYOND EXPECTATIONS.
+
+💡 My Projects
+
+- STUDYmate10 — Educational project.
+- TIME CAPSULE 2027 — Digital time capsule project.
+- Smart Pocket — In development.
+
+🌐 Connect With Me
+
+- Official Website: https://swaraj08j.github.io/
+- GitHub: https://github.com/Swaraj08J
+
+---
+
+Think. Create. Innovate.
